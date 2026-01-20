@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cup Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🪙 Cup Guessing Game</h1>
+  <p>Guess which cup hides the coin</p>
+
+  <div class="game">
+    <div class="cup" onclick="guess(0)">🥤</div>
+    <div class="cup" onclick="guess(1)">🥤</div>
+    <div class="cup" onclick="guess(2)">🥤</div>
+  </div>
+
+  <p id="result"></p>
+  <button onclick="startGame()">🔄 Play Again</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
