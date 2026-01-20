@@ -7,18 +7,29 @@
 </head>
 <body>
 
-  <h1>🪙 Cup Guessing Game</h1>
-  <p>Guess which cup hides the coin</p>
+ <body>
 
-  <div class="game">
-    <div class="cup" onclick="guess(0)">🥤</div>
-    <div class="cup" onclick="guess(1)">🥤</div>
-    <div class="cup" onclick="guess(2)">🥤</div>
+  <div class="container">
+    <h1>🪙 Cup Guessing Game</h1>
+    <div class="subtitle">Find the coin. Test your luck.</div>
+
+    <div class="game">
+      <div class="cup" onclick="guess(0)">🥤</div>
+      <div class="cup" onclick="guess(1)">🥤</div>
+      <div class="cup" onclick="guess(2)">🥤</div>
+    </div>
+
+    <div id="result"></div>
+
+    <button onclick="startGame()">🔄 Play Again</button>
+
+    <div class="footer">
+      Made by a Bangladeshi developer 🇧🇩
+    </div>
   </div>
 
-  <p id="result"></p>
-  <button onclick="startGame()">🔄 Play Again</button>
-
   <script src="script.js"></script>
+</body>
+
 </body>
 </html>

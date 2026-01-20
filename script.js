@@ -7,7 +7,8 @@ function startGame() {
 
 function guess(choice) {
   if (choice === coinPosition) {
-    document.getElementById("result").innerText = "🎉 You WON! Coin was here!";
+    document.getElementById("result").innerText =
+      "🎉 Correct! You found the coin!";
   } else {
     document.getElementById("result").innerText =
       "❌ Wrong! Coin was under cup " + (coinPosition + 1);
